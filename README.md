@@ -1,86 +1,57 @@
-# 🌐 Central Macatuba
+# Central Macatuba
 
-A **Central Macatuba** é a infraestrutura digital oficial que atua como **hub operacional e backbone tecnológico** do ecossistema digital do município de Macatuba – SP.
+A **Central Macatuba** é um projeto **independente**, desenvolvido pelo **Desenvolvedor EE (DevEE)**, que reúne informações e serviços digitais sobre Macatuba – SP em um só lugar: [centralmacatuba.qzz.io](https://centralmacatuba.qzz.io).
 
-Seu objetivo é **integrar, padronizar e orquestrar** todos os serviços digitais municipais em uma arquitetura unificada, modular, escalável e orientada à segurança.
+> A Central Macatuba **não tem vínculo com a Prefeitura Municipal de Macatuba** e **não é um canal oficial** da administração municipal.
 
-🔗 https://centralmacatuba.qzz.io
+Lançada em **19 de dezembro de 2026**, a plataforma é modular: APIs, fontes de dados, front-ends e microaplicações independentes, publicados sob o domínio `centralmacatuba.qzz.io` e seus subdomínios.
 
-🔗 https://centralmacatuba.dpdns.org
+## Módulos
 
----
+- **Jornal** – notícias e informações sobre a cidade
+- **Tempo** – previsão e condições climáticas
+- **Mapa** – visualização geográfica e pontos de interesse
+- **SOS** – informações e orientações de utilidade em situações de risco
+- **Informações** – dados e utilidade pública sobre Macatuba
+- **Serviços** – serviços digitais do projeto
 
-## 🏗️ Visão Geral
+> **SOS não é um serviço de atendimento ou despacho de emergência e não recebe chamadas emergenciais.** Em uma emergência, ligue **190** (Polícia Militar), **193** (Corpo de Bombeiros) ou **192** (SAMU).
 
-A Central Macatuba não é apenas um site, mas uma **plataforma de orquestração digital**, responsável por:
+## Serviços em produção
 
-- Centralizar dados estratégicos
-- Automatizar fluxos operacionais
-- Padronizar serviços digitais
-- Integrar APIs e microaplicações
-- Distribuir inteligência contextual em tempo real
+| Serviço | Endereço |
+|---|---|
+| Site principal | [centralmacatuba.qzz.io](https://centralmacatuba.qzz.io) |
+| CM ID — identidade e login único | [id.centralmacatuba.qzz.io](https://id.centralmacatuba.qzz.io) |
+| HOST — hospedagem gratuita | [host.centralmacatuba.qzz.io](https://host.centralmacatuba.qzz.io) |
+| Bot do Telegram | [telegram.centralmacatuba.qzz.io](https://telegram.centralmacatuba.qzz.io) |
+| Bot do Discord | [discord.centralmacatuba.qzz.io](https://discord.centralmacatuba.qzz.io) |
+| Servidor MCP | [mcp.centralmacatuba.qzz.io](https://mcp.centralmacatuba.qzz.io) |
+| Wiki | [centralmacatuba.miraheze.org](https://centralmacatuba.miraheze.org) |
+| Fórum | [centralmacatuba.discourse.group](https://centralmacatuba.discourse.group) |
+| Status dos serviços | [status.centralmacatuba.qzz.io](https://status.centralmacatuba.qzz.io) |
+| Documentos legais | [legal.centralmacatuba.qzz.io](https://legal.centralmacatuba.qzz.io) |
 
-Funciona como a **base estrutural da cidade digital**.
+## Pacotes npm
 
----
+Publicados no npm e no GitHub Packages, no escopo `@centralmacatuba`:
 
-## 🧩 Arquitetura
+| Pacote | Versão |
+|---|---|
+| [`@centralmacatuba/api`](https://www.npmjs.com/package/@centralmacatuba/api) | 0.1.1 |
+| [`@centralmacatuba/cli`](https://www.npmjs.com/package/@centralmacatuba/cli) | 0.1.5 |
+| [`@centralmacatuba/mcp`](https://www.npmjs.com/package/@centralmacatuba/mcp) | 0.1.2 |
+| [`@centralmacatuba/api-lsp`](https://www.npmjs.com/package/@centralmacatuba/api-lsp) | 0.1.2 |
+| [`@centralmacatuba/status`](https://www.npmjs.com/package/@centralmacatuba/status) | 0.1.0 |
 
-A plataforma é construída sobre princípios de:
+## Documentos legais
 
-- **Arquitetura modular**
-- **Interoperabilidade**
-- **Alta disponibilidade**
-- **Segurança por design**
-- **Governança centralizada**
+Política de privacidade, termos de uso e aviso legal globais do projeto estão em [legal.centralmacatuba.qzz.io](https://legal.centralmacatuba.qzz.io). Cada serviço também mantém suas páginas específicas, que prevalecem para aquele serviço em caso de conflito.
 
-### Camadas principais:
-- Front-ends independentes
-- APIs e serviços internos
-- Camada de orquestração
-- Integração de dados
-- Controle e governança
+## Autor
 
----
+**Desenvolvedor EE (DevEE)** — criador e desenvolvedor da Central Macatuba.
 
-## 📦 Módulos Integrados
+## Licença
 
-A Central Macatuba consolida diferentes microaplicações, como:
-
-- 📰 **Jornal** – notícias e comunicados oficiais
-- 🌦️ **Tempo** – informações climáticas
-- 🗺️ **Mapa** – visualização geográfica
-- 🚨 **SOS** – serviços emergenciais
-- ℹ️ **Informações Macatuba** – dados institucionais e utilidade pública
-
----
-
-## 🔐 Segurança e Governança
-
-- Padronização de acessos
-- Separação de responsabilidades
-- Controle centralizado
-- Preparação para compliance e auditoria
-- Estrutura preparada para expansão futura
-
----
-
-## 🚀 Objetivos do Projeto
-
-- Ser a **fonte única de verdade** dos serviços digitais do município
-- Reduzir fragmentação de sistemas
-- Facilitar manutenção e evolução
-- Garantir consistência, segurança e escalabilidade
-- Criar uma base sólida para a cidade digital
-
----
-
-## 👤 Autor
-
-**Desenvolvedor EE**  
-Criador e arquiteto da Central Macatuba
-
----
-
-## 📄 Licença
-Este projeto segue a licença definida no repositório.
+Todos os direitos reservados. Veja o arquivo [LICENSE](LICENSE).
