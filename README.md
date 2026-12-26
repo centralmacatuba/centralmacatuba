@@ -24,9 +24,13 @@ Lançada em **19 de dezembro de 2026**, a plataforma é modular: APIs, fontes de
 | Site principal | [centralmacatuba.qzz.io](https://centralmacatuba.qzz.io) |
 | CM ID — identidade e login único | [id.centralmacatuba.qzz.io](https://id.centralmacatuba.qzz.io) |
 | HOST — hospedagem gratuita | [host.centralmacatuba.qzz.io](https://host.centralmacatuba.qzz.io) |
+| API pública | [publica.api.centralmacatuba.qzz.io](https://publica.api.centralmacatuba.qzz.io) |
 | Bot do Telegram | [telegram.centralmacatuba.qzz.io](https://telegram.centralmacatuba.qzz.io) |
 | Bot do Discord | [discord.centralmacatuba.qzz.io](https://discord.centralmacatuba.qzz.io) |
 | Servidor MCP | [mcp.centralmacatuba.qzz.io](https://mcp.centralmacatuba.qzz.io) |
+| Mcraft Network | [network.mcraft.centralmacatuba.qzz.io](https://network.mcraft.centralmacatuba.qzz.io) |
+| Mcraft Maps | [maps.mcraft.centralmacatuba.qzz.io](https://maps.mcraft.centralmacatuba.qzz.io) |
+| Mcraft Mods | [mods.mcraft.centralmacatuba.qzz.io](https://mods.mcraft.centralmacatuba.qzz.io) |
 | Wiki | [centralmacatuba.miraheze.org](https://centralmacatuba.miraheze.org) |
 | Fórum | [centralmacatuba.discourse.group](https://centralmacatuba.discourse.group) |
 | Status dos serviços | [status.centralmacatuba.qzz.io](https://status.centralmacatuba.qzz.io) |
